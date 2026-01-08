@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>IC Smart Services | Security</title>
+    <link rel="icon" type="image/webp" href="ICLogo.webp">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Icons -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top custom-navbar">
+    <div class="container">
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <img src="ICLogo.webp" alt="IC Smart Services" class="logo me-2">
+            <span>IC Smart Services</span>
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="index.html#about">Sobre nosotros</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#services">Servicios</a></li>
+                <li class="nav-item"><a class="nav-link" href="index.html#contact">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero-section" style="background: linear-gradient(rgba(10,37,64,.8), rgba(10,37,64,.8)), url('security.webp') center/cover no-repeat;">
+    <div class="container text-center">
+        <h1 class="animate-fade">Soluciones de Seguridad Profesional</h1>
+        <p class="animate-slide">Instalación, mantenimiento y monitoreo de cámaras para tu hogar o negocio</p>
+        <a href="#security-services" class="btn btn-primary btn-lg mt-3">Ver servicios</a>
+    </div>
+</header>
+
+<!-- SOBRE EL SERVICIO -->
+<section id="about" class="section-padding">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6">
+                <h2>Protege tu Hogar o Negocio</h2>
+                <p>
+                    En IC Smart Services ofrecemos soluciones completas de seguridad con instalación profesional
+                    de cámaras y sistemas de monitoreo. Nuestro objetivo es brindarte tranquilidad y control total
+                    sobre tus espacios.
+                </p>
+                <ul class="benefits">
+                    <li><i class="fa-solid fa-check"></i> Instalación de cámaras para interiores y exteriores</li>
+                    <li><i class="fa-solid fa-check"></i> Mantenimiento y configuración profesional</li>
+                    <li><i class="fa-solid fa-check"></i> Monitoreo remoto desde tu app</li>
+                    <li><i class="fa-solid fa-check"></i> Sistemas con grabación y almacenamiento seguro</li>
+                </ul>
+            </div>
+            <div class="col-md-6 text-center">
+                <div class="image-box">
+                    <img src="security.webp" alt="IC Smart Services Security" class="img-fluid rounded-img">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICIOS DE SEGURIDAD -->
+<section id="security-services" class="services-section">
+    <div class="container">
+        <h2 class="text-center mb-5">Servicios de Seguridad</h2>
+        <div class="row g-4">
+
+            <!-- Instalación de Cámaras -->
+            <div class="col-md-6">
+                <div class="service-card">
+                    <i class="fa-solid fa-video"></i>
+                    <h5>Instalación de Cámaras</h5>
+                    <p>Colocamos cámaras de seguridad para interiores y exteriores con cobertura completa.</p>
+                    <button class="btn btn-primary btn-sm mt-2" onclick="enviarWhatsApp('Instalación de Cámaras')">
+                        Solicitar servicio
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mantenimiento y Configuración -->
+            <div class="col-md-6">
+                <div class="service-card">
+                    <i class="fa-solid fa-gears"></i>
+                    <h5>Mantenimiento y Configuración</h5>
+                    <p>Revisión y mantenimiento de sistemas de seguridad para garantizar su correcto funcionamiento.</p>
+                    <button class="btn btn-primary btn-sm mt-2" onclick="enviarWhatsApp('Mantenimiento y Configuración')">
+                        Solicitar servicio
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CARACTERÍSTICAS -->
+<section class="section-padding" id="features">
+    <div class="container">
+        <h2 class="text-center mb-5">Características de Nuestras Cámaras</h2>
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-microphone-lines"></i>
+                    <h5>Audio Bidireccional</h5>
+                    <p>Algunos equipos cuentan con audio bidireccional. Otras cámaras podrían no grabar audio o sólo permitir escuchar.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-hdd"></i>
+                    <h5>Grabadores y Almacenamiento</h5>
+                    <p>Configuramos grabadores DVR/NVR y almacenamiento seguro para tus videos.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-robot"></i>
+                    <h5>IA y Detecciones Inteligentes</h5>
+                    <p>Algunos sistemas cuentan con inteligencia artificial para notificaciones y detecciones automáticas de movimiento.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h5>Monitoreo desde App</h5>
+                    <p>Visualiza tus cámaras en tiempo real desde tu celular o computadora y recibe notificaciones instantáneas.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-signal"></i>
+                    <h5>Tipo de Cámara</h5>
+                    <p>Disponibles en analógicas o IP, según tus necesidades de instalación y presupuesto.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="service-card">
+                    <i class="fa-solid fa-moon"></i>
+                    <h5>Visión Nocturna</h5>
+                    <p>Cámaras con visión nocturna para seguridad 24/7 en cualquier condición de luz.</p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contact" class="section-padding" style="background: var(--bg-light);">
+    <div class="container">
+        <h2 class="text-center mb-5">Contáctanos para Seguridad</h2>
+
+        <div class="row g-4 align-items-start">
+
+            <!-- COLUMNA IZQUIERDA -->
+            <div class="col-md-6">
+                <h4>IC Smart Services | Security</h4>
+                <p>Solicita información sobre instalación, mantenimiento y sistemas de seguridad.</p>
+
+                <ul class="contact-info">
+                    <li>
+                        <i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong>
+                        <a href="https://wa.me/522221106016?text=%C2%A1Hola%20*IC%20Smart%20Services*!%20Me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n%20sobre%20seguridad" target="_blank"> 222 110 6016</a> <br>
+
+                        <i class="fa-brands fa-facebook"></i> <strong>Facebook:</strong>
+                        <a href="https://www.facebook.com/share/17VCcT4UKA/" target="_blank"> IC Smart Services</a> <br>
+
+                        <i class="fa-brands fa-tiktok"></i> <strong>TikTok:</strong>
+                        <a href="https://www.tiktok.com/@imer.coria" target="_blank"> @imer.coria</a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <strong>Horario de Atención:</strong><br>
+                        Lunes a Viernes: 9:00 AM - 7:00 PM.<br>
+                        Sábados: 10:00 AM - 3:00 PM.
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <strong>Ubicaciones:</strong><br>
+                        Servicios previamente cotizados y agendados en:<br>
+                        Puebla de Zaragoza, Puebla.<br>
+                        Atoyac de Álvarez, Guerrero.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- COLUMNA DERECHA -->
+            <div class="col-md-6">
+                <h4>Envíanos un mensaje</h4>
+
+                <form onsubmit="sendWhatsApp(event)">
+                    <div class="mb-3">
+                        <input type="text" id="name" class="form-control" placeholder="Nombre" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <input type="email" id="email" class="form-control" placeholder="Correo (opcional)">
+                    </div>
+
+                    <div class="mb-3">
+                        <textarea id="message" class="form-control" rows="4" placeholder="Quiero información sobre seguridad..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-success w-100">
+                        <i class="fa-brands fa-whatsapp"></i> Enviar por WhatsApp
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="custom-footer">
+    <div class="container">
+        <div class="row justify-content-center">
+
+            <div class="col-md-2 mb-3">
+                    <img src="ICLogo.webp" class="footer-logo me-3">
+            </div>
+
+            <div class="col-md-4 mb-3">
+                    <p>
+                        <strong>IC Smart Services</strong><br>
+                        Empresa enfocada en soluciones tecnológicas, soporte técnico,
+                        desarrollo web y servicios digitales para hogares y negocios.
+                    </p>
+            </div>
+
+            <div class="col-md-2 mb-3">
+                <h6>Menú</h6>
+                <ul class="footer-menu">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="index.html#about">Sobre nosotros</a></li>
+                    <li><a href="index.html#services">Servicios</a></li>
+                    <li><a href="index.html#contact">Contacto</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2 mb-3">
+                <h6>Redes Sociales</h6>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/17VCcT4UKA/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.tiktok.com/@imer.coria?_r=1&_t=ZS-92mABAiGHfU" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://wa.me/522221106016" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <p class="text-center small">© 2026 IC Smart Services. Sitio desarrollado por IC Pages.</p>
+    </div>
+</footer>
+
+<script>
+function enviarWhatsApp(servicio) {
+    let phone = "522221106016";
+    let text = `¡Hola *IC Smart Services*! Quiero información sobre ${servicio}.`;
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, "_blank");
+}
+
+function sendWhatsApp(event) {
+    event.preventDefault();
+
+    const name = document.getElementById("name").value.trim();
+    const email = document.getElementById("email").value.trim();
+    const message = document.getElementById("message").value.trim();
+
+    const phone = "522221106016";
+
+    let text = `¡Hola *IC Smart Services*! Soy ${name}.\n`;
+
+    if (email !== "") {
+        text += `Correo: ${email}.\n`;
+    }
+
+    text += `Mensaje: ${message}.`;
+
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, "_blank");
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
